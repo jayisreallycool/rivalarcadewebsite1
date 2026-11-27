@@ -42,6 +42,18 @@ export default function About() {
           </div>
         </div>
       </Section>
+      <Section>
+        <Heading kicker="The maker" title="Built by Jay Lopez" />
+        <p className="mt-4 max-w-3xl leading-relaxed text-mist">
+          RivalArcade is an independent project by Jay Lopez, the creator behind{' '}
+          <a href="https://www.jaysmoneyguides.com" target="_blank" rel="noopener" className="font-bold text-gold hover:text-gold-hi">JaysMoneyGuides</a>,
+          where he publishes practical guides on building income online. Promoting a game of your own? The{' '}
+          <a href="https://muse.ai/s/game-promo-pack-sales-page-ad69xa2qnuww/XnCnL_ps80pTe12RjeLET7-aQ3jkwq-JwIYGDsoIEgk" target="_blank" rel="noopener" className="font-bold text-gold hover:text-gold-hi">30-Day Game Promo Pack</a>{' '}
+          holds the exact templates used to promote RivalArcade, and its book-length companion, the{' '}
+          <a href="https://the-guide-vault.vercel.app/#book-indie-game-promo-playbook" target="_blank" rel="noopener" className="font-bold text-gold hover:text-gold-hi">Indie Game Promo Playbook</a>,
+          is in The Guide Vault.
+        </p>
+      </Section>
       <RelatedLinks links={[
         { href: '/how-it-works', label: 'How it works', text: 'From first tap to ranked play.' },
         { href: '/games', label: 'The games', text: 'All twelve, with controls and scoring.' },

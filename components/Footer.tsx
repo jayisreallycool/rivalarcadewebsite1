@@ -48,6 +48,17 @@ export default async function Footer() {
         </div>
       </div>
       <div className="border-t border-line">
+        <div className="mx-auto max-w-7xl px-5 py-8 sm:px-8">
+          <h2 className="text-xs font-black uppercase tracking-[0.2em] text-gold">Part of the JaysMoneyGuides network</h2>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2.5">
+            <li><a href="https://www.jaysmoneyguides.com" target="_blank" rel="noopener" className="text-sm text-white/70 hover:text-white">JaysMoneyGuides — money guides &amp; tools</a></li>
+            <li><a href="https://the-guide-vault.vercel.app" target="_blank" rel="noopener" className="text-sm text-white/70 hover:text-white">The Guide Vault — ebook store</a></li>
+            <li><a href="https://jaysmoneyguides.gumroad.com" target="_blank" rel="noopener" className="text-sm text-white/70 hover:text-white">Gumroad store — guides &amp; creator packs</a></li>
+            <li><a href="https://www.youtube.com/@Jaysmoneyguideschannel" target="_blank" rel="noopener" className="text-sm text-white/70 hover:text-white">YouTube — @Jaysmoneyguideschannel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div className="border-t border-line">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-6 text-sm text-white/50 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <p>© {new Date().getFullYear()} RivalArcade. Rival Coins are a cosmetic currency with no cash value.</p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
