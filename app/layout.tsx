@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: 'Free competitive 3D skill games in your browser: 1v1 duels on the exact same seed, live arenas, scheduled cups, the RivalRank ladder and Mythic cosmetics. No downloads, no pay-to-win.',
   applicationName: SITE_NAME,
   icons: { icon: [{ url: '/brand/icon.svg', type: 'image/svg+xml' }, { url: '/brand/icon-192.png', sizes: '192x192' }], apple: '/brand/apple-icon.png' },
-  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+  verification: { google: 'zGEHQI-uhin2egMbTfyFD6MHNAzXX-kVKPPhzfqet1Y' },
   formatDetection: { telephone: false },
   category: 'games',
 };
