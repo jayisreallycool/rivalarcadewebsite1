@@ -14,7 +14,9 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <Header bar={bar ?? null} />
       <main id="main">{children}</main>
       <Footer />
-      <Analytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
+      {/* GA4 for the rivalarcade property. NEXT_PUBLIC_GA_ID still wins when set; the built-in
+          default keeps the tag (and its consent banner) alive when the env var is absent. */}
+      <Analytics gaId={process.env.NEXT_PUBLIC_GA_ID || 'G-546HXFX1TY'} />
       <JsonLd data={[orgLd(), websiteLd()]} />
     </div>
   );
